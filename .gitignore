@@ -1,0 +1,26 @@
+# Build & Package artifacts
+.build/
+.swiftpm/
+build/
+dist/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Runtime caches & databases
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# macOS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local secrets, encrypted exports & addon packages
+.env
+.env.*
+*.prismcb*
+*.key
+*.prismaddon

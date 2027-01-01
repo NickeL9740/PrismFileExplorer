@@ -1,0 +1,40 @@
+{
+  "id": "com.prism.examples.hello-addon",
+  "name": "Hello Demo",
+  "version": "1.0.0",
+  "addonPlatformVersion": "2.3",
+  "author": "Prism Examples",
+  "description": "Minimal bilingual reference Addon demonstrating parameter reading, v2.3 modular localization, and NDJSON progress streaming.",
+  "kind": "action",
+  "executable": "run.py",
+  "icon": "sparkles",
+  "localization": {
+    "defaultLocale": "en",
+    "localesDir": "locales"
+  },
+  "i18n": {
+    "zh-Hans": {
+      "name": "示例问候",
+      "description": "极简双语示例插件，演示参数读取、v2.3 模块化多语言与 NDJSON 实时进度回传。",
+      "parameters": {
+        "greeting": "问候语前缀",
+        "include_hidden": "统计隐藏文件"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "key": "greeting",
+      "label": "Greeting Prefix",
+      "type": "text",
+      "defaultValue": "Hello from Demo",
+      "placeholder": "Hello from Demo"
+    },
+    {
+      "key": "include_hidden",
+      "label": "Count hidden items",
+      "type": "toggle",
+      "defaultValue": "false"
+    }
+  ]
+}

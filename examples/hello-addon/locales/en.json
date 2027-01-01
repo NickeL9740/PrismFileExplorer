@@ -1,0 +1,6 @@
+{
+  "greeting.default": "Hello from Demo",
+  "progress.inspecting": "Inspecting target directory...",
+  "progress.summarizing": "Summarizing results...",
+  "result.summary": "{greeting}! Found {count} item(s) in '{folder}'."
+}

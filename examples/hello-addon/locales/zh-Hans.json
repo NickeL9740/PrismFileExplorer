@@ -1,0 +1,6 @@
+{
+  "greeting.default": "你好，来自示例插件",
+  "progress.inspecting": "正在读取目录信息…",
+  "progress.summarizing": "正在汇总结果…",
+  "result.summary": "{greeting}！当前目录「{folder}」统计到 {count} 项。"
+}
